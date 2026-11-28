@@ -1,0 +1,48 @@
+import { RamadanDua } from '../types/ramadan';
+
+export const RAMADAN_DUAS: RamadanDua[] = [
+  {
+    id: 'iftar_sunnah',
+    title: 'Dua at the time of Iftar',
+    titleBn: 'ইফতারের মূল সুন্নাত দোয়া',
+    occasion: 'iftar',
+    arabic: 'ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الأَجْرُ إِنْ شَاءَ اللَّهُ',
+    transliteration: 'Zahaba az-zama\'u wabtallati al-\'urooqu wa thabata al-ajru in shaa Allah',
+    bengali: 'পিপাসা দূরীভূত হলো, শিরা-উপশিরা সিক্ত হলো এবং আল্লাহর ইচ্ছায় সওয়াব ও পুরস্কার নিশ্চিত হলো।',
+    english: 'The thirst has gone, the veins are moistened, and the reward is confirmed, if Allah wills.',
+    source: 'সুনানে আবু দাউদ • ২৩৫৭ (সহীহ)',
+  },
+  {
+    id: 'iftar_traditional',
+    title: 'Dua before breaking the fast',
+    titleBn: 'ইফতার শুরুর প্রচলিত দোয়া',
+    occasion: 'iftar',
+    arabic: 'اللَّهُمَّ إِنِّي لَكَ صُمْتُ وَعَلَىٰ رِزْقِكَ أَفْطَرْتُ',
+    transliteration: 'Allahumma innee laka sumtu wa \'alaa rizqika aftartu',
+    bengali: 'হে আল্লাহ! আমি আপনার সন্তুষ্টির জন্যই রোজা রেখেছি এবং আপনার দেওয়া রিজিক দিয়েই ইফতার করছি।',
+    english: 'O Allah, for You I have fasted, and with Your provision I break my fast.',
+    source: 'সুনানে আবু দাউদ • ২৩৫৮ (হাসান)',
+  },
+  {
+    id: 'sehri_niyyah',
+    title: 'Intention for Fasting',
+    titleBn: 'রোজার নিয়ত ও সংকল্প',
+    occasion: 'sehri',
+    arabic: 'نَوَيْتُ أَنْ أَصُومَ غَدًا مِنْ شَهْرِ رَمَضَانَ الْمُبَارَكِ فَرْضًا لَكَ يَا اللَّهُ',
+    transliteration: 'Nawaytu an asooma ghadan min shahri ramadaana al-mubaaraki fardan laka yaa Allah',
+    bengali: 'হে আল্লাহ! আমি আগামীকাল পবিত্র রমজান মাসের ফরজ রোজা রাখার দৃঢ় সংকল্প করছি। (মনে মনে সংকল্পই যথেষ্ট)',
+    english: 'I intend to fast tomorrow for the month of Ramadan, an obligation for Your sake, O Allah.',
+    source: 'ফিকহুল ইসলাম ও নিয়তের বিধান',
+  },
+  {
+    id: 'laylatul_qadr',
+    title: 'Dua for Laylatul Qadr',
+    titleBn: 'শবে কদর ও শেষ দশকের শ্রেষ্ঠ দোয়া',
+    occasion: 'laylatul_qadr',
+    arabic: 'اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي',
+    transliteration: 'Allahumma innaka \'afuwwun tuhibbul \'afwa fa\'fu \'annee',
+    bengali: 'হে আল্লাহ! আপনি ক্ষমাশীল, আপনি ক্ষমা করতে ভালোবাসেন; অতএব আমাকে ক্ষমা করে দিন।',
+    english: 'O Allah, You are Pardoning, You love to pardon, so pardon me.',
+    source: 'জামে তিরমিযী • ৩৫১৩ (সহীহ)',
+  },
+];
